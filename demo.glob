@@ -1,0 +1,140 @@
+DIGEST 41b80fcf8ce94998bf4ced36274b2890
+Fdemo
+R56:60 Stdlib.Arith.Arith <> <> lib
+R87:90 Stdlib.Lists.List <> <> lib
+def 134:142 <> factorial
+R149:151 Corelib.Init.Datatypes <> nat ind
+binder 145:145 <> n:1
+R156:158 Corelib.Init.Datatypes <> nat ind
+R171:171 demo <> n:1 var
+R182:182 Corelib.Init.Datatypes <> O constr
+R193:193 Corelib.Init.Datatypes <> S constr
+R202:204 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R201:201 demo <> n:1 var
+R205:213 demo <> factorial:2 def
+R234:242 demo <> factorial def
+def 314:327 <> factorial_tail
+R334:336 Corelib.Init.Datatypes <> nat ind
+binder 330:330 <> n:4
+R341:343 Corelib.Init.Datatypes <> nat ind
+R371:373 Corelib.Init.Datatypes <> nat ind
+binder 363:363 <> n:6
+binder 365:367 <> acc:7
+R378:380 Corelib.Init.Datatypes <> nat ind
+R395:395 demo <> n:6 var
+R408:408 Corelib.Init.Datatypes <> O constr
+R413:415 demo <> acc:7 var
+R423:423 Corelib.Init.Datatypes <> S constr
+R431:433 demo <> aux:8 var
+R440:442 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R439:439 demo <> n:6 var
+R443:445 demo <> acc:7 var
+binder 358:360 <> aux:10
+R461:463 demo <> aux:10 var
+R465:465 demo <> n:4 var
+R479:492 demo <> factorial_tail def
+def 567:576 <> fib_helper
+R583:585 Corelib.Init.Datatypes <> nat ind
+binder 579:579 <> n:11
+R593:595 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R590:592 Corelib.Init.Datatypes <> nat ind
+R596:598 Corelib.Init.Datatypes <> nat ind
+R611:611 demo <> n:11 var
+R622:622 Corelib.Init.Datatypes <> O constr
+R627:627 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R629:630 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R632:632 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R638:638 Corelib.Init.Datatypes <> S constr
+R664:673 demo <> fib_helper:12 def
+binder 655:655 <> a:14
+binder 658:658 <> b:15
+R685:685 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R687:688 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R694:694 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R686:686 demo <> b:15 var
+R690:692 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R689:689 demo <> a:14 var
+R693:693 demo <> b:15 var
+def 715:717 <> fib
+R724:726 Corelib.Init.Datatypes <> nat ind
+binder 720:720 <> n:16
+R731:733 Corelib.Init.Datatypes <> nat ind
+R738:740 Corelib.Init.Datatypes <> fst def
+R743:752 demo <> fib_helper def
+R754:754 demo <> n:16 var
+R767:769 demo <> fib def
+def 838:840 <> rev
+binder 843:843 <> A:17
+R858:861 Corelib.Init.Datatypes <> list ind
+R863:863 demo <> A:17 var
+binder 854:854 <> l:18
+R868:871 Corelib.Init.Datatypes <> list ind
+R873:873 demo <> A:17 var
+R886:886 demo <> l:18 var
+R897:899 Corelib.Init.Datatypes <> nil constr
+R904:906 Corelib.Init.Datatypes <> nil constr
+R912:915 Corelib.Init.Datatypes <> cons constr
+R931:934 Corelib.Init.Datatypes <> ::list_scope:x_'++'_x not
+R925:927 demo <> rev:19 def
+R935:938 Corelib.Init.Datatypes <> cons constr
+R942:944 Corelib.Init.Datatypes <> nil constr
+R962:964 demo <> rev def
+R968:971 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R973:976 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R978:981 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R982:984 Corelib.Init.Datatypes <> nil constr
+def 1067:1072 <> append
+binder 1075:1075 <> A:21
+R1094:1097 Corelib.Init.Datatypes <> list ind
+R1099:1099 demo <> A:21 var
+binder 1086:1087 <> l1:22
+binder 1089:1090 <> l2:23
+R1104:1107 Corelib.Init.Datatypes <> list ind
+R1109:1109 demo <> A:21 var
+R1122:1123 demo <> l1:22 var
+R1134:1136 Corelib.Init.Datatypes <> nil constr
+R1141:1142 demo <> l2:23 var
+R1148:1151 Corelib.Init.Datatypes <> cons constr
+R1162:1165 Corelib.Init.Datatypes <> cons constr
+R1170:1175 demo <> append:24 def
+R1181:1182 demo <> l2:23 var
+R1201:1206 demo <> append def
+R1226:1229 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R1231:1234 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R1235:1237 Corelib.Init.Datatypes <> nil constr
+R1210:1213 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R1215:1218 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R1219:1221 Corelib.Init.Datatypes <> nil constr
+def 1455:1461 <> is_even
+def 1545:1550 <> is_odd
+R1468:1470 Corelib.Init.Datatypes <> nat ind
+binder 1464:1464 <> n:26
+R1557:1559 Corelib.Init.Datatypes <> nat ind
+binder 1553:1553 <> n:27
+R1475:1478 Corelib.Init.Datatypes <> bool ind
+R1564:1567 Corelib.Init.Datatypes <> bool ind
+R1491:1491 demo <> n:26 var
+R1502:1502 Corelib.Init.Datatypes <> O constr
+R1507:1510 Corelib.Init.Datatypes <> true constr
+R1516:1516 Corelib.Init.Datatypes <> S constr
+R1524:1529 demo <> is_odd:29 def
+R1580:1580 demo <> n:27 var
+R1591:1591 Corelib.Init.Datatypes <> O constr
+R1596:1600 Corelib.Init.Datatypes <> false constr
+R1606:1606 Corelib.Init.Datatypes <> S constr
+R1614:1620 demo <> is_even:28 def
+R1641:1647 demo <> is_even def
+R1673:1678 demo <> is_odd def
+def 1956:1960 <> power
+R1974:1976 Corelib.Init.Datatypes <> nat ind
+binder 1963:1966 <> base:32
+binder 1968:1970 <> exp:33
+R1981:1983 Corelib.Init.Datatypes <> nat ind
+R1996:1998 demo <> exp:33 var
+R2009:2009 Corelib.Init.Datatypes <> O constr
+R2020:2020 Corelib.Init.Datatypes <> S constr
+R2034:2036 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R2030:2033 demo <> base:32 var
+R2037:2041 demo <> power:34 def
+R2043:2046 demo <> base:32 var
+R2069:2073 demo <> power def
